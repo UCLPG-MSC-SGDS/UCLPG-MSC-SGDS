@@ -41,3 +41,8 @@ I use statistical modelling, geospatial analysis and data science to study quest
 ## Publications
 
 See my [UCL publications profile](https://profiles.ucl.ac.uk/66048-anwar-musah/publications) for my publication record.
+
+
+## Codex token activity
+
+![Daily Codex token activity, captured 30 November 2026](./Screenshot%202026-11-30%20at%2010.39.38.png)
