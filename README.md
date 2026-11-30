@@ -45,4 +45,8 @@ See my [UCL publications profile](https://profiles.ucl.ac.uk/66048-anwar-musah/p
 
 ## Codex token activity
 
-![Daily Codex token activity, captured 30 November 2026](./Screenshot%202026-11-30%20at%2010.39.38.png)
+<img src="./Screenshot%202026-11-30%20at%2010.39.38.png" alt="Daily Codex token activity, captured 30 November 2026" width="100%">
+
+**62 active days** · **16 active weeks** · **7-day longest streak**
+
+Snapshot from 30 November 2026.
